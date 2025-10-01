@@ -1,15 +1,16 @@
 #divOfDivs{
-    width: 714px;
     border: 1px solid black;
     display: flex;
     flex-wrap: wrap;
-    gap: 0px;
-    
+    gap: 0px;    
+    width: 640px;
+    height: 640px;
 }
 
-#smallDivs{
-    width: 40px;
-    height: 40px;
+.smallDivs{
+    flex: 0 0 calc(100% / 16);
+    aspect-ratio: 1 / 1;
     border: 1px solid black;
     background-color: gray;
+    box-sizing: border-box;
 }
