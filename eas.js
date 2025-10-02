@@ -32,7 +32,10 @@ function generateGrid (gridSide) {
     
 
     cell.addEventListener("mouseover", () => {
-        cell.style.backgroundColor = "black";
+        let r = Math.floor(Math.random() * 256);
+        let g = Math.floor(Math.random() * 256);
+        let b = Math.floor(Math.random() * 256);
+        cell.style.backgroundColor = `rgb(${r}, ${g}, ${b})`;
     });
 }
 };
